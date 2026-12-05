@@ -2,7 +2,7 @@
 
 Web & game developer.
 
-If a task can be complicated, it will make it .
+If a task can be complicated, I will make it .
 
 I use **Arch**, btw.
 
